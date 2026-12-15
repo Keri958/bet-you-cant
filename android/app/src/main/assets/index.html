@@ -1,1 +1,45 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#10101a"><title>BET YOU CAN'T</title><link rel="stylesheet" href="style.css"></head><body><main class="app"><header><div class="brand">BET YOU <span>CAN'T</span></div><div class="tag">PROVE IT. IF YOU CAN.</div></header><section id="home" class="panel"><div class="eyebrow">YOUR NEXT DARE</div><h1 id="challengeTitle">10 taps. 3 seconds.</h1><p id="challengeDesc">Tap the button ten times before the timer runs out.</p><button class="primary" id="startBtn">I CAN DO THIS</button><button class="ghost" id="randomBtn">GIVE ME ANOTHER DARE ↻</button><div class="stats"><div><b id="wins">0</b><small>DARES BEATEN</small></div><div><b id="best">—</b><small>BEST TIME</small></div></div></section><section id="game" class="panel hidden"><div class="eyebrow" id="gameLabel">THE TAP TEST</div><div class="timer" id="timer">3.00</div><h2 id="instruction">TAP 10 TIMES!</h2><div class="progress" id="progress">0 / 10</div><button id="actionBtn" class="action">TAP!</button><button id="cancelBtn" class="ghost">QUIT CHALLENGE</button></section><section id="result" class="panel hidden"><div class="eyebrow">THE VERDICT</div><div class="emoji" id="resultEmoji">🏆</div><h1 id="resultTitle">YOU DID IT!</h1><p id="resultText">That was close.</p><button class="primary" id="againBtn">RUN IT BACK</button><button class="ghost" id="shareBtn">CHALLENGE A FRIEND ↗</button><button class="ghost" id="homeBtn">BACK HOME</button></section><footer>NO EXCUSES. JUST ONE MORE TRY.</footer></main><script src="game.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0b0d18"><meta name="description" content="Tiny dares. Big confidence. Prove it.">
+<title>BET YOU CAN'T</title><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<main class="app">
+<header class="topbar">
+ <div class="brand-lockup"><div class="logo-mark" aria-label="BET YOU CAN'T logo"><svg viewBox="0 0 64 64" role="img"><path d="M9 12h27c12 0 18 6 18 15 0 6-3 10-8 12 7 2 10 7 10 14 0 10-8 16-20 16H9V12Z" transform="translate(0 -5)" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/><path d="m25 27 8 8-8 8" fill="none" stroke="var(--accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><div class="brand">BET YOU <span>CAN'T</span></div><div class="tag">PROVE IT. IF YOU CAN.</div></div></div>
+ <div class="top-actions"><button class="icon-btn" id="soundBtn" aria-label="Toggle sound" title="Sound">♫</button><button class="icon-btn" id="themeBtn" aria-label="Change theme" title="Change theme">◐</button></div>
+</header>
+<div class="ticker"><span class="live-dot"></span> THE DARE ZONE <span class="ticker-line"></span><span id="dailyLabel">TODAY'S CHALLENGE IS WAITING</span></div>
+<section id="home" class="screen">
+ <div class="hero"><div class="hero-copy"><div class="eyebrow">ARE YOU BUILT DIFFERENT?</div><h1>Talk is<br><span>cheap.</span><br>Prove it.</h1><p>Quick challenges. No excuses. Just you versus the clock.</p></div><div class="hero-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="bolt">⚡</div><div class="art-stamp">CAN<br>YOU?</div></div></div>
+ <div class="section-head"><div><div class="eyebrow">PICK YOUR BATTLE</div><h2>Choose a dare</h2></div><span class="pill">3 CHALLENGES</span></div>
+ <div class="challenge-list">
+  <button class="challenge-card selected" data-mode="0"><span class="card-icon yellow">↯</span><span class="card-copy"><b>Thumb of fury</b><small>10 taps before 3 seconds</small></span><span class="card-arrow">›</span></button>
+  <button class="challenge-card" data-mode="1"><span class="card-icon purple">◎</span><span class="card-copy"><b>Iron finger</b><small>Hold on for 8 seconds</small></span><span class="card-arrow">›</span></button>
+  <button class="challenge-card" data-mode="2"><span class="card-icon green">⚡</span><span class="card-copy"><b>Lightning reflex</b><small>Hit green as fast as you can</small></span><span class="card-arrow">›</span></button>
+ </div>
+ <button class="primary" id="startBtn"><span>ACCEPT THE DARE</span><span class="button-arrow">→</span></button>
+ <div class="stats-grid"><div class="stat-card"><span class="stat-icon">🏆</span><b id="wins">0</b><small>DARES BEATEN</small></div><div class="stat-card"><span class="stat-icon">⏱</span><b id="best">—</b><small>BEST TIME</small></div><div class="stat-card"><span class="stat-icon">🔥</span><b id="streak">0</b><small>WIN STREAK</small></div></div>
+ <div class="tip"><span>✦</span><div><b>THE ONLY RULE</b><small>One more try. That's how legends are made.</small></div></div>
+</section>
+<section id="game" class="screen hidden">
+ <button class="back-btn" id="backBtn">← BACK TO DARES</button>
+ <div class="game-top"><span class="eyebrow" id="gameLabel">THE TAP TEST</span><span class="pill" id="levelPill">LEVEL 01</span></div>
+ <h1 class="game-title" id="instruction">TAP LIKE<br>YOU MEAN IT.</h1>
+ <div class="timer-wrap"><div class="timer-ring"><div class="timer" id="timer">3.00</div><small id="timerUnit">SECONDS</small></div></div>
+ <div class="progress-row"><span id="progressLabel">YOUR TAPS</span><b id="progress">0 / 10</b></div><div class="meter"><span id="meterFill"></span></div>
+ <button id="actionBtn" class="action"><span id="actionText">TAP!</span><span class="action-sub" id="actionSub">GO GO GO</span></button>
+ <p class="game-hint" id="gameHint">Ten taps. Three seconds. Easy?</p>
+ <button class="ghost" id="quitBtn">QUIT CHALLENGE</button>
+</section>
+<section id="result" class="screen hidden">
+ <div class="result-burst" id="resultEmoji">🏆</div><div class="eyebrow" id="resultEyebrow">THE VERDICT IS IN</div><h1 id="resultTitle">YOU DID IT!</h1><p id="resultText">That was seriously quick.</p>
+ <div class="result-score"><small>YOUR RESULT</small><b id="resultScore">10 / 10</b></div>
+ <button class="primary" id="againBtn"><span>RUN IT BACK</span><span class="button-arrow">↻</span></button><button class="ghost" id="shareBtn">CHALLENGE A FRIEND ↗</button><button class="text-btn" id="homeBtn">BACK TO HOME</button>
+</section>
+<footer><span>BET YOU CAN'T</span><span>BUILT FOR THE BOLD ✦</span></footer>
+</main><div class="toast" id="toast"></div><script src="game.js"></script>
+</body></html>
