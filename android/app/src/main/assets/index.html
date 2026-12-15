@@ -15,12 +15,15 @@
 <div class="ticker"><span class="live-dot"></span> THE DARE ZONE <span class="ticker-line"></span><span id="dailyLabel">TODAY'S CHALLENGE IS WAITING</span></div>
 <section id="home" class="screen">
  <div class="hero"><div class="hero-copy"><div class="eyebrow">ARE YOU BUILT DIFFERENT?</div><h1>Talk is<br><span>cheap.</span><br>Prove it.</h1><p>Quick challenges. No excuses. Just you versus the clock.</p></div><div class="hero-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="bolt">⚡</div><div class="art-stamp">CAN<br>YOU?</div></div></div>
- <div class="section-head"><div><div class="eyebrow">PICK YOUR BATTLE</div><h2>Choose a dare</h2></div><span class="pill">3 CHALLENGES</span></div>
+ <div class="section-head"><div><div class="eyebrow">PICK YOUR BATTLE</div><h2>Choose a dare</h2></div><span class="pill">5 CHALLENGES</span></div>
  <div class="challenge-list">
   <button class="challenge-card selected" data-mode="0"><span class="card-icon yellow">↯</span><span class="card-copy"><b>Thumb of fury</b><small>10 taps before 3 seconds</small></span><span class="card-arrow">›</span></button>
   <button class="challenge-card" data-mode="1"><span class="card-icon purple">◎</span><span class="card-copy"><b>Iron finger</b><small>Hold on for 8 seconds</small></span><span class="card-arrow">›</span></button>
-  <button class="challenge-card" data-mode="2"><span class="card-icon green">⚡</span><span class="card-copy"><b>Lightning reflex</b><small>Hit green as fast as you can</small></span><span class="card-arrow">›</span></button>
+  <button class="challenge-card" data-mode="2"><span class="card-icon green">⚡</span><span class="card-copy"><b>Lightning reflex</b><small>Hit green as fast as you can <em class="record">NOT YET</em></small></span><span class="card-arrow">›</span></button>
+  <button class="challenge-card" data-mode="3"><span class="card-icon yellow">✦</span><span class="card-copy"><b>Tap storm</b><small>20 taps before 5 seconds <em class="record">NOT YET</em></small></span><span class="card-arrow">›</span></button>
+  <button class="challenge-card" data-mode="4"><span class="card-icon purple">◉</span><span class="card-copy"><b>Iron will</b><small>Hold on for 15 seconds <em class="record">NOT YET</em></small></span><span class="card-arrow">›</span></button>
  </div>
+ <button class="ghost" id="dailyBtn">⚡ PLAY TODAY’S DAILY DARE</button>
  <button class="primary" id="startBtn"><span>ACCEPT THE DARE</span><span class="button-arrow">→</span></button>
  <div class="stats-grid"><div class="stat-card"><span class="stat-icon">🏆</span><b id="wins">0</b><small>DARES BEATEN</small></div><div class="stat-card"><span class="stat-icon">⏱</span><b id="best">—</b><small>BEST TIME</small></div><div class="stat-card"><span class="stat-icon">🔥</span><b id="streak">0</b><small>WIN STREAK</small></div></div>
  <div class="tip"><span>✦</span><div><b>THE ONLY RULE</b><small>One more try. That's how legends are made.</small></div></div>
@@ -41,5 +44,5 @@
  <button class="primary" id="againBtn"><span>RUN IT BACK</span><span class="button-arrow">↻</span></button><button class="ghost" id="shareBtn">CHALLENGE A FRIEND ↗</button><button class="text-btn" id="homeBtn">BACK TO HOME</button>
 </section>
 <footer><span>BET YOU CAN'T</span><span>BUILT FOR THE BOLD ✦</span></footer>
-</main><div class="toast" id="toast"></div><script src="game.js"></script>
+</main><div class="toast" id="toast"></div><script>if("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("./sw.js").catch(()=>{});</script><script src="game.js"></script>
 </body></html>
