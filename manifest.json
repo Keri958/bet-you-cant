@@ -1,1 +1,1 @@
-{"name":"BET YOU CAN'T","short_name":"BET YOU CAN'T","start_url":"./","display":"standalone","background_color":"#10101a","theme_color":"#10101a","description":"Tiny dares. Big confidence."}
+{"name":"BET YOU CAN'T","short_name":"BET YOU CAN'T","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#0b0d18","theme_color":"#0b0d18","description":"Tiny dares. Big confidence. Prove it.","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
