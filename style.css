@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=DM+Sans:wght@400;500;600;700;800;900&display=swap');
 :root{color-scheme:dark;--bg:#0b0d18;--panel:#151929;--panel2:#1b2134;--line:#2b334b;--text:#f7f8ff;--muted:#9ba4bb;--accent:#ffd447;--accent2:#ff9f43;--good:#66e6ae;--purple:#a78bfa;--shadow:0 18px 48px #0005}
 *{box-sizing:border-box}html{min-height:100%;background:var(--bg)}body{margin:0;min-height:100vh;min-height:100dvh;background:radial-gradient(ellipse at 50% -12%,#282447 0,transparent 48%),var(--bg);color:var(--text);font-family:'DM Sans',system-ui,sans-serif;overflow-x:hidden;user-select:none;-webkit-tap-highlight-color:transparent}
 body[data-theme="light"]{color-scheme:light;--bg:#f2f3f9;--panel:#fff;--panel2:#f6f6fb;--line:#dfe2ec;--text:#171a2a;--muted:#697187;--shadow:0 18px 48px #18203b16;background:radial-gradient(ellipse at 50% -12%,#e4dcff 0,transparent 48%),var(--bg)}
