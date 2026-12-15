@@ -41,5 +41,5 @@
  <button class="primary" id="againBtn"><span>RUN IT BACK</span><span class="button-arrow">↻</span></button><button class="ghost" id="shareBtn">CHALLENGE A FRIEND ↗</button><button class="text-btn" id="homeBtn">BACK TO HOME</button>
 </section>
 <footer><span>BET YOU CAN'T</span><span>BUILT FOR THE BOLD ✦</span></footer>
-</main><div class="toast" id="toast"></div><script src="game.js"></script>
+</main><div class="toast" id="toast"></div><script>if("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("./sw.js").catch(()=>{});</script><script src="game.js"></script>
 </body></html>
