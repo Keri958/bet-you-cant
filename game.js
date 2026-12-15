@@ -4,7 +4,7 @@ const $=id=>document.getElementById(id);const modes=[
  {title:'IRON FINGER',label:'THE PATIENCE TEST',time:8,goal:8},
  {title:'LIGHTNING REFLEX',label:'THE REACTION TEST',time:0,goal:1}
 ];
-let mode=0,phase='home',timerId=null,startAt=0,holdAt=0,taps=0,readyAt=0,won=0,streak=0,best=localStorage.getItem('byc_best')||'—',sound=localStorage.getItem('byc_sound')!=='off',theme=localStorage.getItem('byc_theme')||'dark',audio=null;
+let mode=0,phase='home',timerId=null,startAt=0,holdAt=0,holding=false,taps=0,readyAt=0,won=0,streak=0,best=localStorage.getItem('byc_best')||'—',sound=localStorage.getItem('byc_sound')!=='off',theme=localStorage.getItem('byc_theme')||'dark',audio=null;
 const getWins=()=>Number(localStorage.getItem('byc_wins')||0);
 function show(id){['home','game','result'].forEach(x=>$(x).classList.toggle('hidden',x!==id));phase=id}
 function stats(){$('wins').textContent=getWins();$('best').textContent=best==='—'?'—':best+'s';$('streak').textContent=localStorage.getItem('byc_streak')||'0'}
